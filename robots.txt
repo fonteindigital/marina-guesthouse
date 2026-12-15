@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://marinaguesthouse.co/sitemap.xml
+Sitemap: https://www.marinaguesthouse.co/sitemap.xml
